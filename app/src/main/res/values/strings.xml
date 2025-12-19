@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Measure App</string>
+    <string name="projects">Projects</string>
+    <string name="create_project">Create Project</string>
+    <string name="project_name">Project Name</string>
+    <string name="measures">Measures</string>
+    <string name="create_measure">Create Measure</string>
+    <string name="measure_name">Measure Name</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="analyze">Analyze</string>
+    <string name="water_consumption">Water Consumption</string>
+    <string name="room_humidity_temp">Room Humidity &amp; Temperature</string>
+    <string name="reminder_set">Reminder set for 10 minutes</string>
+    <string name="take_follow_up_photo">Take Follow-up Photo</string>
+    <string name="insights">Insights</string>
+    <string name="no_data">No data available</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
+
+

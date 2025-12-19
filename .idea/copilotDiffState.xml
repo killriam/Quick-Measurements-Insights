@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/gradle.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/gradle.properties" />
+              <option name="originalContent" value="# Project-wide Gradle settings.&#10;# IDE (e.g. Android Studio) users:&#10;# Gradle settings configured through the IDE *will override*&#10;# any settings specified in this file.&#10;# For more details on how to configure your build environment visit&#10;# http://www.gradle.org/docs/current/userguide/build_environment.html&#10;# Specifies the JVM arguments used for the daemon process.&#10;# The setting is particularly useful for tweaking memory settings.&#10;org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8&#10;# When configured, Gradle will run in incubating parallel mode.&#10;# This option should only be used with decoupled projects. More details, visit&#10;# http://www.gradle.org/docs/current/userguide/multi_project_builds.html#sec:decoupled_projects&#10;# org.gradle.parallel=true&#10;# AndroidX package structure to make it clearer which packages are bundled with the&#10;# Android operating system, and which are packaged with your app's APK&#10;# https://developer.android.com/topic/libraries/support-library/androidx-rn&#10;android.useAndroidX=true&#10;# Kotlin code style for this project: &quot;official&quot; or &quot;obsolete&quot;:&#10;kotlin.code.style=official&#10;# Enables namespacing of each library's R class so that its R class includes only the&#10;# resources declared in the library itself and none from the library's dependencies,&#10;# thereby reducing the size of the R class for that library&#10;android.nonTransitiveRClass=true&#10;&#10;&#10;" />
+              <option name="updatedContent" value="# Project-wide Gradle settings.&#13;&#10;# IDE (e.g. Android Studio) users:&#13;&#10;# Gradle settings configured through the IDE *will override*&#13;&#10;# any settings specified in this file.&#13;&#10;# For more details on how to configure your build environment visit&#13;&#10;# http://www.gradle.org/docs/current/userguide/build_environment.html&#13;&#10;# Specifies the JVM arguments used for the daemon process.&#13;&#10;# The setting is particularly useful for tweaking memory settings.&#13;&#10;org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8 --add-exports=jdk.compiler/com.sun.tools.javac.main=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.comp=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.code=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=jdk.compiler/com.sun.tools.javac.processing=ALL-UNNAMED&#13;&#10;# When configured, Gradle will run in incubating parallel mode.&#13;&#10;# This option should only be used with decoupled projects. More details, visit&#13;&#10;# http://www.gradle.org/docs/current/userguide/multi_project_builds.html#sec:decoupled_projects&#13;&#10;# org.gradle.parallel=true&#13;&#10;# AndroidX package structure to make it clearer which packages are bundled with the&#13;&#10;# Android operating system, and which are packaged with your app's APK&#13;&#10;# https://developer.android.com/topic/libraries/support-library/androidx-rn&#13;&#10;android.useAndroidX=true&#13;&#10;# Kotlin code style for this project: &quot;official&quot; or &quot;obsolete&quot;:&#13;&#10;kotlin.code.style=official&#13;&#10;# Enables namespacing of each library's R class so that its R class includes only the&#13;&#10;# resources declared in the library itself and none from the library's dependencies,&#13;&#10;# thereby reducing the size of the R class for that library&#13;&#10;android.nonTransitiveRClass=true" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/gradlew">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/gradlew" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="#!/usr/bin/env sh&#10;# -----------------------------------------------------------------------------&#10;# Gradle start up script for UN*X&#10;# This is a small, robust wrapper that resolves symlinks and handles spaces&#10;# in the path to the wrapper JAR (important for directories like &quot;humidity check&quot;).&#10;# -----------------------------------------------------------------------------&#10;&#10;# Name of the program&#10;PROGNAME=$(basename &quot;$0&quot;)&#10;&#10;# Resolve links - $0 may be a symlink&#10;this=&quot;$0&quot;&#10;while [ -h &quot;$this&quot; ]; do&#10;  ls=$(ls -ld &quot;$this&quot;)&#10;  link=$(expr &quot;$ls&quot; : '.*-&gt; \(.*\)$')&#10;  if expr &quot;$link&quot; : '/.*' &gt;/dev/null; then&#10;    this=&quot;$link&quot;&#10;  else&#10;    this=$(dirname &quot;$this&quot;)/&quot;$link&quot;&#10;  fi&#10;done&#10;&#10;# Get the directory where the script resides&#10;PRGDIR=$(dirname &quot;$this&quot;)&#10;&#10;# Launch Gradle wrapper JAR. Use exec so the JVM process replaces the shell script.&#10;exec java ${JAVA_OPTS} -jar &quot;$PRGDIR/gradle/wrapper/gradle-wrapper.jar&quot; &quot;$@&quot;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/gradlew.bat">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/gradlew.bat" />
+              <option name="updatedContent" value="@echo off&#13;&#10;REM Minimal Gradle wrapper launcher for Windows&#13;&#10;setlocal&#13;&#10;set DIRNAME=%~dp0&#13;&#10;java -jar &quot;%DIRNAME%gradle\wrapper\gradle-wrapper.jar&quot; %*&#13;&#10;endlocal&#13;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
